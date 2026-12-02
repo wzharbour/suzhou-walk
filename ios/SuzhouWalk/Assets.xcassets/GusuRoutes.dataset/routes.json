@@ -1,0 +1,18 @@
+[
+  {
+    "name": "城南 · 从城门到藏书楼",
+    "ids": ["wumen", "panmen", "ruiguang", "wenmiao", "canglang", "wangshi"]
+  },
+  {
+    "name": "城东 · 寺塔与园林",
+    "ids": ["twinpagodas", "ouyuan", "shizilin", "zhuozheng"]
+  },
+  {
+    "name": "城西 · 从小说走进园记",
+    "ids": ["changmen", "liuyuan"]
+  },
+  {
+    "name": "山塘 · 从阊门走到虎丘塔",
+    "ids": ["changmen", "baigong", "duanliang", "qianrenshi", "jianchi", "yunyan"]
+  }
+]

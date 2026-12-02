@@ -1,0 +1,20 @@
+name: iOS simulator build
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate catalog and map resources
+        run: python3 scripts/check_project.py
+      - name: Build SuzhouWalk for the iPhone simulator
+        run: |
+          xcodebuild -version
+          xcodebuild -project ios/SuzhouWalk.xcodeproj -target SuzhouWalk \
+            -configuration Debug -sdk iphonesimulator CODE_SIGNING_ALLOWED=NO \
+            SYMROOT="$RUNNER_TEMP/SuzhouWalkBuild" OBJROOT="$RUNNER_TEMP/SuzhouWalkIntermediates" build

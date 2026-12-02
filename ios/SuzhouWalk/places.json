@@ -1,0 +1,551 @@
+[
+  {
+    "id": "canglang",
+    "name": "沧浪亭",
+    "district": "苏州 · 姑苏区",
+    "latitude": 31.2970,
+    "longitude": 120.6217,
+    "question": "苏舜钦写在水边的亭子，为什么今天在山上？",
+    "encounter": {
+      "id": "canglang-waterside", "period": "北宋", "title": "水边择亭",
+      "scene": "你在竹影里摊开一张空纸。同行人把笔递过来：“这地方若要留给没来过的人，你先画哪一笔？”",
+      "prompt": "给这张访古手记留下第一笔",
+      "choices": [
+        {
+          "id": "water", "label": "先画水岸",
+          "outcome": "你沿纸边勾出一道弯曲的水线，留一小片空白给亭子。收笔时，水岸已经成了画里最容易认路的地方。"
+        },
+        {
+          "id": "path", "label": "先画竹间小径",
+          "outcome": "你从纸角画入一条小径，在竹丛间转一个弯，直到尽头才添上水面。后来读画的人，也得先走进园子，才能见到亭子。"
+        }
+      ],
+      "historicalNote": "苏舜钦在《沧浪亭记》中叙述自己沿水间的小路寻得旧园，后来购地筑亭。水岸与竹间小径取自这段记述。同行人、对话和画图动作是本作的情境创作。",
+      "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202310/9ddbff4b870f49368217365a9480ab63.shtml"
+    },
+    "fieldNote": "先看园外水岸，再找园内山上的亭子。苏舜钦记下了临水筑亭的经历。到清康熙三十五年（1696），宋荦重修，将亭移到土山之上。眼前的山亭和北宋文章里的水亭，对应着两次不同的营建。",
+    "stories": [
+      {
+        "period": "北宋", "label": "沧浪亭 · 水亭",
+        "headline": "苏舜钦为何选中这片水岸？",
+        "account": "庆历年间，苏舜钦在城中寻得一片三面临水的旧园，购地筑亭。他在《沧浪亭记》中记下了自己第一次沿水走近它的经过。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202310/9ddbff4b870f49368217365a9480ab63.shtml"
+      },
+      {
+        "period": "南宋", "label": "韩园",
+        "headline": "《平江图》里的韩园在哪里？",
+        "account": "绍兴年间，这片园林归韩世忠所有。读南宋《平江图》时，可以找“韩园”这个名字，再对照今天的沧浪亭。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202310/9ddbff4b870f49368217365a9480ab63.shtml"
+      },
+      {
+        "period": "明", "label": "大云庵 · 沧浪亭",
+        "headline": "谁寻访旧迹，重新筑起了沧浪亭？",
+        "account": "僧人文瑛在大云庵重建沧浪亭。归有光写下另一篇《沧浪亭记》，把园林与寺庵的变迁串了起来。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202310/9ddbff4b870f49368217365a9480ab63.shtml"
+      },
+      {
+        "period": "清", "label": "沧浪亭 · 山亭",
+        "headline": "临水的亭子是什么时候移上山的？",
+        "account": "康熙三十五年（1696），江苏巡抚宋荦重修园林，将亭移到土山上。今日访园，可以借山亭和水岸读懂这次变化。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/sjyc/201904/92cba6ca05a2451bb363c82895cc862e.shtml"
+      }
+    ],
+    "works": [
+      {
+        "author": "苏舜钦",
+        "era": "北宋",
+        "title": "沧浪亭记",
+        "excerpt": "构亭北埼，号沧浪焉。",
+        "relation": "园主自记",
+        "context": "离开京城来到吴中后，苏舜钦买下旧园，在水边筑亭。这句话记下了建亭的位置和取名。"
+      },
+      {
+        "author": "归有光",
+        "era": "明",
+        "title": "沧浪亭记",
+        "excerpt": "文瑛寻古遗事，复子美之构于荒残灭没之馀",
+        "relation": "记述重建",
+        "context": "子美是苏舜钦的字。数百年后，归有光写下同名文章，讲僧人文瑛如何在旧址上重建沧浪亭。"
+      }
+    ],
+    "literarySource": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202310/9ddbff4b870f49368217365a9480ab63.shtml",
+    "historySource": "https://ylj.suzhou.gov.cn/szsylj/sjyc/201904/92cba6ca05a2451bb363c82895cc862e.shtml"
+  },
+  {
+    "id": "wenmiao", "name": "苏州文庙", "district": "苏州 · 姑苏区",
+    "latitude": 31.296, "longitude": 120.619,
+    "question": "为什么苏州的文庙里有一所学校的历史？",
+    "fieldNote": "把文庙和州学放在一起读，再看范仲淹如何把祭孔与办学安排在同一处。",
+    "works": [],
+    "historySource": "https://dfzb.suzhou.gov.cn/dfzb/szdq/201901/57c24d8ceee54595850596099a7a5c26.shtml",
+    "stories": [
+      {
+        "period": "北宋", "label": "苏州州学",
+        "headline": "1035 年，范仲淹在哪里办学？",
+        "account": "在苏州任知州时，范仲淹选用吴越钱氏北园旧地兴建州学，把授课的学舍和祭孔的庙堂设在一起。今日文庙的来历就藏在这个安排里。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/201901/57c24d8ceee54595850596099a7a5c26.shtml"
+      },
+      {
+        "period": "南宋", "label": "平江府学",
+        "headline": "战火过后，谁重修了平江府学？",
+        "account": "府学在建炎四年（1130）毁于战火。绍兴十一年（1141），平江知府梁汝嘉主持重修。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/201901/57c24d8ceee54595850596099a7a5c26.shtml"
+      },
+      {
+        "period": "清", "label": "苏州府学",
+        "headline": "同治年间，文庙经历了什么？",
+        "account": "同治三年至七年（1864—1868），江苏巡抚李鸿章、丁日昌相继主持重建。北宋创建、清代重建，是同一处庙学的两段历史。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/201901/57c24d8ceee54595850596099a7a5c26.shtml"
+      }
+    ]
+  },
+  {
+    "id": "zhuozheng",
+    "name": "拙政园",
+    "district": "东北街",
+    "latitude": 31.326473,
+    "longitude": 120.624727,
+    "coordinateSource": "https://www.openstreetmap.org/way/468359738",
+    "question": "文徵明给朋友的园子数出了多少处景？",
+    "fieldNote": "沿池岸走一段，记下一处从桥上与廊下看起来完全不同的景物。再读园记，看看文徵明怎样给景物命名。",
+    "historySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201911/b852c23fcc704e738e1f59f22ac3ce06.shtml",
+    "stories": [
+      {
+        "period": "明",
+        "label": "王氏拙政园",
+        "headline": "一座私园，三十一处有名字的风景",
+        "account": "嘉靖十二年，文徵明为王献臣写园记，把堂、楼、亭、池等一一数出。今天逛园时，可以试着用他的办法观察一片水面怎样分出不同的景。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201911/b852c23fcc704e738e1f59f22ac3ce06.shtml"
+      }
+    ],
+    "works": [
+      {
+        "author": "文徵明",
+        "era": "明",
+        "title": "王氏拙政园记",
+        "excerpt": "总三十有一，名曰拙政园。",
+        "relation": "文徵明笔下的王氏园林",
+        "context": "原文逐项记下园中的建筑与山水。今天所见的格局经历过后人的改建。"
+      }
+    ],
+    "literarySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201911/b852c23fcc704e738e1f59f22ac3ce06.shtml"
+  },
+  {
+    "id": "shizilin",
+    "name": "狮子林",
+    "district": "园林路",
+    "latitude": 31.323111,
+    "longitude": 120.624832,
+    "coordinateSource": "https://www.openstreetmap.org/way/44679451",
+    "question": "谁为禅师建园，谁又带着画卷来游？",
+    "fieldNote": "绕同一块湖石走半圈，选两个能看见不同轮廓的位置。站定后再读倪瓒画园与乾隆看画的故事。",
+    "historySource": "https://ylj.suzhou.gov.cn/szsylj/ylml/201904/afb382ddaa0e427cab8d525b35f2674a.shtml",
+    "stories": [
+      {
+        "period": "元",
+        "label": "狮子林",
+        "headline": "弟子们给天如禅师建了一处居所",
+        "account": "至正二年（1342），天如禅师的弟子在苏州为老师建园。今日以叠石闻名的园子，早年的故事要从师徒的生活说起。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylml/201904/afb382ddaa0e427cab8d525b35f2674a.shtml"
+      },
+      {
+        "period": "明",
+        "label": "狮子林",
+        "headline": "倪瓒把园林画上纸",
+        "account": "洪武六年，倪瓒作《狮子林图》。把画家的时代和园子的创始年代分别记下来，就能看清这座园子如何从禅师居所成为画题。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylml/201904/afb382ddaa0e427cab8d525b35f2674a.shtml"
+      },
+      {
+        "period": "清",
+        "label": "狮子林",
+        "headline": "乾隆带着一幅旧画看园",
+        "account": "1757 年乾隆再到江南，在狮子林展卷对景。后来承德也出现了文园狮子林，苏州的叠石趣味由此传到了塞外。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/sjyc/201905/767dcf47765b40549969f1a6989c689c.shtml"
+      }
+    ],
+    "works": []
+  },
+  {
+    "id": "wangshi",
+    "name": "网师园",
+    "district": "阔家头巷",
+    "latitude": 31.300411,
+    "longitude": 120.629791,
+    "coordinateSource": "https://www.openstreetmap.org/way/44679452",
+    "question": "一位藏书人的花圃，怎样有了渔人的名字？",
+    "fieldNote": "从巷门慢慢走到池边。先看宅门如何标明身份，再找园里与渔隐有关的题名。",
+    "historySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201705/d78299225b66412a949690f8c4273b60.shtml",
+    "stories": [
+      {
+        "period": "南宋",
+        "label": "万卷堂",
+        "headline": "史正志把藏书和花圃安在一处",
+        "account": "南宋淳熙初，史正志退居苏州。他的藏书之处名为万卷堂，花圃取名渔隐。两个名字各说了主人生活的一面。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201705/d78299225b66412a949690f8c4273b60.shtml"
+      },
+      {
+        "period": "清",
+        "label": "网师园",
+        "headline": "宋宗元从旧花圃的名字里取意",
+        "account": "乾隆年间，宋宗元以渔人自况，沿用渔隐的意思，又借附近王思巷的读音给园子取名。今天读巷口的园名，还能读到南宋留下的线索。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201705/d78299225b66412a949690f8c4273b60.shtml"
+      }
+    ],
+    "works": []
+  },
+  {
+    "id": "ouyuan",
+    "name": "耦园",
+    "district": "小新桥巷",
+    "latitude": 31.318367,
+    "longitude": 120.634062,
+    "coordinateSource": "https://www.openstreetmap.org/way/492151336",
+    "question": "严永华在诗里怎样想象两个人的住处？",
+    "fieldNote": "从临水的一侧看园宅，再找住宅两旁的花园。读完严永华的题画诗，写下你会选哪一侧临窗读书。",
+    "historySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201705/ba9ce64b6fd3452588e129f368c4f7ac.shtml",
+    "stories": [
+      {
+        "period": "清",
+        "label": "耦园",
+        "headline": "一座宅院东西各有一园",
+        "account": "清末沈秉成与严永华在此居住。园名里的“耦”既能让人想到两人一起耕作，也能在住宅左右各有一座花园的格局里找到呼应。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201705/ba9ce64b6fd3452588e129f368c4f7ac.shtml"
+      }
+    ],
+    "works": [
+      {
+        "author": "严永华",
+        "era": "清",
+        "title": "题自画水村偕隐图便面诗",
+        "excerpt": "为问他年偕隐地，风光得似此间无？",
+        "relation": "园主的诗与画",
+        "context": "严永华把与伴侣归隐的愿望写进自己的题画诗。可把这句诗与临水的园宅对读。"
+      }
+    ],
+    "literarySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201705/ba9ce64b6fd3452588e129f368c4f7ac.shtml"
+  },
+  {
+    "id": "liuyuan",
+    "name": "留园",
+    "district": "留园路",
+    "latitude": 31.317623,
+    "longitude": 120.588267,
+    "coordinateSource": "https://www.openstreetmap.org/way/420034522",
+    "question": "为什么明代的东园，到了清代却叫留园？",
+    "fieldNote": "在长廊里找一段嵌进墙面的书法。留心人行走时，是先看清石上的字，还是先透过漏窗看见园景。",
+    "historySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201705/9c7affcbbcb64403a36ac85561b3566c.shtml",
+    "stories": [
+      {
+        "period": "明",
+        "label": "东园",
+        "headline": "袁宏道用一幅画来比喻园中的石屏",
+        "account": "万历年间，徐泰时在阊门外建东园。袁宏道记下叠山匠人周时臣的石屏，用观画的眼光来写造园。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201705/9c7affcbbcb64403a36ac85561b3566c.shtml"
+      },
+      {
+        "period": "清",
+        "label": "寒碧山庄与留园",
+        "headline": "从刘园到留园，只换了一个字",
+        "account": "刘恕修园，把书法刻进廊壁，园子俗称刘园。盛康后来接手，沿用读音，把名字写成了今天的留园。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/sjyc/201905/b7c0f2058c75498c9ecbacf234e25b08.shtml"
+      }
+    ],
+    "works": [
+      {
+        "author": "袁宏道",
+        "era": "明",
+        "title": "园亭记略",
+        "excerpt": "如一幅山水横披画。",
+        "relation": "文学中的东园石屏",
+        "context": "袁宏道把眼前的石屏比作一幅横着铺开的山水画。这句话记的是明代东园的叠山。"
+      }
+    ],
+    "literarySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201705/9c7affcbbcb64403a36ac85561b3566c.shtml"
+  },
+  {
+    "id": "changmen",
+    "name": "阊门",
+    "district": "西中市",
+    "latitude": 31.317315,
+    "longitude": 120.601399,
+    "coordinateSource": "https://www.openstreetmap.org/way/783426393",
+    "question": "为什么《红楼梦》从苏州这座城门写起？",
+    "fieldNote": "沿西中市走到城门，再朝门外的河看一眼。带着小说第一回，从城内走到作者写下的“阊门外”。",
+    "historySource": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202308/3779851f21714ca3ad92ede2e7e086cd.shtml",
+    "stories": [
+      {
+        "period": "唐",
+        "label": "阊门",
+        "headline": "白居易任苏州刺史时，从这里往虎丘开河筑堤",
+        "account": "825 年白居易到苏州任职。连接阊门和虎丘的水道与堤路，是山塘故事的起点。地图标出靠城的一端，可顺着水系辨认通向城外的方向。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202308/3779851f21714ca3ad92ede2e7e086cd.shtml"
+      },
+      {
+        "period": "清",
+        "label": "阊门",
+        "headline": "曹雪芹用一座真城门引读者入梦",
+        "account": "《红楼梦》第一回先点出姑苏、阊门，再将视线推向门外街巷。可在城门边对读这段开场，把小说中的街巷留给想象。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202308/3779851f21714ca3ad92ede2e7e086cd.shtml"
+      }
+    ],
+    "works": [
+      {
+        "author": "曹雪芹",
+        "era": "清",
+        "title": "红楼梦·第一回",
+        "excerpt": "最是红尘中一二等富贵风流之地。",
+        "relation": "小说开篇点名阊门",
+        "context": "甄士隐的故事从阊门外展开。此处标记小说明确提到的城门。"
+      }
+    ],
+    "literarySource": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202308/3779851f21714ca3ad92ede2e7e086cd.shtml"
+  },
+  {
+    "id": "panmen",
+    "name": "盘门",
+    "district": "古城西南",
+    "latitude": 31.289555,
+    "longitude": 120.611954,
+    "coordinateSource": "https://www.openstreetmap.org/way/685088107",
+    "question": "行船和行人，过去怎样从同一处进城？",
+    "fieldNote": "在开放步道上找一个能同时看见水道和城墙的位置，辨认船行与人行的两个入口。",
+    "historySource": "https://dfzb.suzhou.gov.cn/dfzb/szdq/201811/497a392651c54c2781bf1258f8b40d19.shtml",
+    "stories": [
+      {
+        "period": "元",
+        "label": "盘门",
+        "headline": "在一处城防里给船和人各留一条路",
+        "account": "现存盘门的主体可追溯到元代重建，后来又经明清续修。从水陆两道并列的位置，可以读出苏州城防需要同时照顾陆路和河道。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/201811/497a392651c54c2781bf1258f8b40d19.shtml"
+      }
+    ],
+    "works": []
+  },
+  {
+    "id": "ruiguang",
+    "name": "瑞光塔",
+    "district": "盘门景区",
+    "latitude": 31.291332,
+    "longitude": 120.614433,
+    "coordinateSource": "https://www.openstreetmap.org/way/608471429",
+    "question": "塔里的文物怎样帮人判断砖塔的年代？",
+    "fieldNote": "远看塔身分层，再数一数从这个角度能见到几面。想象第三层塔心砖龛的位置。",
+    "historySource": "https://dfzb.suzhou.gov.cn/dfzb/szdq/201811/497a392651c54c2781bf1258f8b40d19.shtml",
+    "stories": [
+      {
+        "period": "北宋",
+        "label": "瑞光塔",
+        "headline": "第三层塔心藏着断代线索",
+        "account": "1978 年人们在第三层砖龛中发现经卷、宝幢等文物。结合出土材料，地方志办将现存砖塔身的年代记为北宋大中祥符二年（1009）。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/201811/497a392651c54c2781bf1258f8b40d19.shtml"
+      }
+    ],
+    "works": []
+  },
+  {
+    "id": "wumen",
+    "name": "吴门桥",
+    "district": "盘门外护城河",
+    "latitude": 31.288831,
+    "longitude": 120.612472,
+    "coordinateSource": "https://www.openstreetmap.org/way/805819277",
+    "question": "过桥时，你会叫它新桥，还是吴门桥？",
+    "fieldNote": "从岸边看桥孔，再到桥上回望盘门。从这两个角度观察船、人和城门的相对位置。",
+    "historySource": "https://dfzb.suzhou.gov.cn/dfzb/gzdt/201307/d5c39bda22af4efd9868c2605991025f.shtml",
+    "stories": [
+      {
+        "period": "北宋",
+        "label": "新桥",
+        "headline": "盘门外架起一座叫新桥的桥",
+        "account": "地方桥志把这处桥址的开端记在北宋，初名新桥。标记落在今天的桥址，方便把历次桥名放到同一条水道上对读。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/gzdt/201307/d5c39bda22af4efd9868c2605991025f.shtml"
+      },
+      {
+        "period": "南宋",
+        "label": "吴门桥",
+        "headline": "一次重建留下了今天的桥名",
+        "account": "南宋绍定年间，桥在重建后改称吴门桥。从北宋切换到南宋，地图上的同一个位置就换了名字。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/gzdt/201307/d5c39bda22af4efd9868c2605991025f.shtml"
+      }
+    ],
+    "works": []
+  },
+  {
+    "id": "twinpagodas",
+    "name": "罗汉院双塔",
+    "district": "定慧寺巷",
+    "latitude": 31.308912,
+    "longitude": 120.629565,
+    "coordinateSource": "https://www.openstreetmap.org/way/526782681",
+    "question": "两座塔并排时，一座寺院的范围在哪里？",
+    "fieldNote": "找一个两座塔不会重叠的角度，再看正殿遗址的位置。在手记里画下三者之间的位置关系。",
+    "historySource": "https://wglj.suzhou.gov.cn/szwhgdhlyj/whbf/list_tt.shtml",
+    "stories": [
+      {
+        "period": "北宋",
+        "label": "罗汉院双塔",
+        "headline": "把两座塔和正殿遗址放在一起看",
+        "account": "苏州文物保护名录把罗汉院双塔及正殿遗址一并列为北宋古建筑。从院内观察，成对的塔身还能让人想象它们与正殿原先怎样组成一座寺院。",
+        "source": "https://wglj.suzhou.gov.cn/szwhgdhlyj/whbf/list_tt.shtml"
+      }
+    ],
+    "works": []
+  },
+  {
+    "id": "sanqing",
+    "name": "玄妙观三清殿",
+    "district": "观前街",
+    "latitude": 31.314963,
+    "longitude": 120.621917,
+    "coordinateSource": "https://www.openstreetmap.org/way/407520114",
+    "question": "穿过观前街的店铺，还能看到哪座宋代建筑？",
+    "fieldNote": "从街上走近正殿，观察视线何时从招牌移到屋檐。绕到侧面，比较殿身的进深和正面的宽度。",
+    "historySource": "https://wglj.suzhou.gov.cn/szwhgdhlyj/whbf/list_tt.shtml",
+    "stories": [
+      {
+        "period": "南宋",
+        "label": "三清殿",
+        "headline": "观前街里有座南宋大殿",
+        "account": "苏州市的文物保护名录把玄妙观三清殿列为南宋古建筑。来到今天热闹的观前街，可以把观察范围缩到这座有明确断代的殿宇。",
+        "source": "https://wglj.suzhou.gov.cn/szwhgdhlyj/whbf/list_tt.shtml"
+      }
+    ],
+    "works": []
+  },
+  {
+    "id": "beisita",
+    "name": "北寺塔",
+    "district": "人民路",
+    "latitude": 31.324543,
+    "longitude": 120.615402,
+    "coordinateSource": "https://www.openstreetmap.org/way/206076447",
+    "question": "在南宋的《平江图》里，可以找到哪座塔？",
+    "fieldNote": "先从街口看塔尖，再走近寺院看塔身。打开南宋古图，试着找出城北这座地标。",
+    "historySource": "https://dfzb.suzhou.gov.cn/dfzb/fzxh/200912/e8cdd1a6b75f4a6fa47fff8ac67d24b4.shtml",
+    "stories": [
+      {
+        "period": "南宋",
+        "label": "报恩寺塔",
+        "headline": "报恩寺的九层塔进入南宋城市图景",
+        "account": "报恩寺塔在战火后重建，南宋绍兴末年建成九层。地方志将报恩寺列入《平江图》所见寺塔，给今天的看塔人留下一条古今对读的线索。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/fzxh/200912/e8cdd1a6b75f4a6fa47fff8ac67d24b4.shtml"
+      }
+    ],
+    "works": []
+  },
+  {
+    "id": "baigong",
+    "name": "唐少傅白公祠",
+    "district": "山塘街东段",
+    "longitude": 120.599301,
+    "latitude": 31.317493,
+    "coordinateSource": "https://www.openstreetmap.org/node/13994675762",
+    "question": "山塘河与白居易有什么关系？",
+    "fieldNote": "从纪念苑向水边走，在地图上顺着河向西北找虎丘。",
+    "works": [],
+    "historySource": "https://dfzb.suzhou.gov.cn/dfzb/fzxh/200811/48d114921d704be1a89ebbc002582b1e.shtml",
+    "stories": [
+      {
+        "period": "唐",
+        "label": "山塘堤",
+        "headline": "一条水道把城门与虎丘连起来",
+        "account": "白居易任苏州刺史期间疏浚河道、修筑长堤，后人立祠纪念。地图以今天的纪念苑标出这段往事，唐代故事指向的是山塘水道。",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/fzxh/200811/48d114921d704be1a89ebbc002582b1e.shtml"
+      }
+    ]
+  },
+  {
+    "id": "duanliang",
+    "name": "断梁殿",
+    "district": "虎丘二山门",
+    "longitude": 120.57568,
+    "latitude": 31.336047,
+    "coordinateSource": "https://www.openstreetmap.org/way/508339263",
+    "question": "抬头看，梁在什么地方接上了？",
+    "fieldNote": "入殿时先辨三开间，再从侧面寻找两段圆木的接合。",
+    "works": [],
+    "historySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201604/2d16bdab91944770b5c70449f18d26e2.shtml",
+    "stories": [
+      {
+        "period": "元",
+        "label": "二山门",
+        "headline": "一根看似断开的梁怎样跨过三间殿？",
+        "account": "元代重建的殿宇用了两根各跨一间半的圆木相接。俗称里的“断”字，给今天抬头看木构的人留下了提示。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201604/2d16bdab91944770b5c70449f18d26e2.shtml"
+      }
+    ]
+  },
+  {
+    "id": "qianrenshi",
+    "name": "千人石",
+    "district": "虎丘山前",
+    "longitude": 120.576512,
+    "latitude": 31.337223,
+    "coordinateSource": "https://www.openstreetmap.org/way/508339107",
+    "question": "一片山石怎样成了中秋听曲的场地？",
+    "fieldNote": "在石坪边找一个不挡路的位置，看看视线能一直延伸到哪儿。",
+    "works": [
+      {
+        "author": "张岱",
+        "era": "明",
+        "title": "虎丘中秋夜",
+        "excerpt": "皆铺毡席地坐",
+        "relation": "张岱写到千人石上的中秋游人",
+        "context": "对照文中相邻的千人石、剑池，读一读山里的人群怎样依地势聚集。"
+      }
+    ],
+    "historySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201604/a9bdb833599543d59b8fe09f049b7d5f.shtml",
+    "stories": [
+      {
+        "period": "明",
+        "label": "千人石",
+        "headline": "张岱记下虎丘的中秋观众席",
+        "account": "张岱写《虎丘中秋夜》，点出千人石、剑池等地。入夜后，人们在山中席地而坐，各处乐声并起。顺着他写的几个地名走，可以想象声音如何从石坪传向崖壁。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201604/a9bdb833599543d59b8fe09f049b7d5f.shtml"
+      }
+    ],
+    "literarySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201604/a9bdb833599543d59b8fe09f049b7d5f.shtml"
+  },
+  {
+    "id": "jianchi",
+    "name": "剑池",
+    "district": "虎丘石壁",
+    "longitude": 120.576517,
+    "latitude": 31.337628,
+    "coordinateSource": "https://www.openstreetmap.org/way/508339205",
+    "question": "石壁上的字也需要修补吗？",
+    "fieldNote": "站在开放步道上，看水面上方的题刻。试着把石壁、字与水面收进同一眼里。",
+    "works": [],
+    "historySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201801/63596c35f28a4b2381ba123add7532cd.shtml",
+    "stories": [
+      {
+        "period": "明",
+        "label": "虎丘剑池",
+        "headline": "马之骏给题刻的修复留了一篇跋",
+        "account": "明人马之骏参与修复虎丘剑池等题刻，并以跋文记下经过。眼前的大字因此也可以当作一件有修补史的作品来读。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201801/63596c35f28a4b2381ba123add7532cd.shtml"
+      }
+    ]
+  },
+  {
+    "id": "yunyan",
+    "name": "云岩寺塔",
+    "district": "虎丘山顶",
+    "longitude": 120.576354,
+    "latitude": 31.337989,
+    "coordinateSource": "https://www.openstreetmap.org/way/206069300",
+    "question": "这座塔为什么横跨了两个朝代？",
+    "fieldNote": "从山路上先辨认塔顶，再走到近处数塔身的层数与转角。",
+    "works": [],
+    "historySource": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201604/f3f52d3ee502486b8a4873c36b0d24e0.shtml",
+    "stories": [
+      {
+        "period": "北宋",
+        "label": "云岩寺塔",
+        "headline": "动工与建成之间换了朝代",
+        "account": "云岩寺塔于后周显德六年（959）动工，至北宋建隆二年（961）建成。七层八面的砖塔，是这条访古线从山塘走上虎丘时的终点。",
+        "source": "https://ylj.suzhou.gov.cn/szsylj/ylwh/201604/f3f52d3ee502486b8a4873c36b0d24e0.shtml"
+      }
+    ]
+  }
+]
