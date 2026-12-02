@@ -14,6 +14,16 @@
 			isa = PBXBuildFile;
 			fileRef = 00000000000000000000006B;
 		};
+		00000000000000000000006D /* LandmarkScene.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = LandmarkScene.swift;
+			sourceTree = "<group>";
+		};
+		0000000000000000000000D1 /* LandmarkScene.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 00000000000000000000006D;
+		};
 		00000000000000000000006C /* MapTools.swift */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
@@ -148,6 +158,7 @@
 				00000000000000000000006A,
 				00000000000000000000006B,
 				00000000000000000000006C,
+				00000000000000000000006D,
 				000000000000000000000068,
 				000000000000000000000069,
 			);
@@ -171,6 +182,7 @@
 				0000000000000000000000CE,
 				0000000000000000000000CF,
 				0000000000000000000000D0,
+				0000000000000000000000D1,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

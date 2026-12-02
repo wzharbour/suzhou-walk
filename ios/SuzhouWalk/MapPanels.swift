@@ -26,6 +26,18 @@ struct StopCard: View {
     var body: some View {
         NavigationStack {
             Form {
+                if let model = LandmarkModel(placeID: stop.id) {
+                    Section {
+                        NavigationLink {
+                            LandmarkScene(model: model)
+                        } label: {
+                            HStack {
+                                Image(model.thumbnail).resizable().scaledToFit().frame(width: 86, height: 66)
+                                Label("走进立体场景", systemImage: "cube")
+                            }
+                        }
+                    }
+                }
                 Section(period.rawValue + " · 地点内容") {
                     if let place {
                         Text(place.story(in: period)?.headline ?? (period == .all ? place.question : "本时期暂无收录史料。"))

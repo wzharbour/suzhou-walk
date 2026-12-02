@@ -58,6 +58,10 @@
     const story=p=>p?.stories?.find(s=>s.period===data.period);
     const visible=()=>sites.filter(p=>data.period==="历代"||story(p));
     const stopOf=p=>({id:p.id,name:p.name,coord:[p.longitude,p.latitude]});
+    const landmarkImages={
+        yunyan:"../ios/SuzhouWalk/Assets.xcassets/TigerHillPin.imageset/view.png",
+        panmen:"../ios/SuzhouWalk/Assets.xcassets/PanGatePin.imageset/view.png"
+    };
     const sceneTitle={"历代":"苏州古城","唐":"唐 · 苏州","北宋":"北宋 · 苏州","南宋":"南宋 · 平江","元":"元 · 苏州","明":"明 · 苏州府","清":"清 · 苏州府"};
     let zoom=1,center=[0,0],page="",selection=null,fix=null,w=1,h=1;
     const scale=()=>Math.min(w/5500,h/5400)*zoom;
@@ -132,7 +136,9 @@
             const idx=stops.findIndex(t=>t.id===s.id), p=sites.find(t=>t.id===s.id);
             const b=button("",()=>openPoint(s),"pin");
             const title=story(p)?.label||s.name;
-            b.append(node("b",idx<0?"⌖":String(idx+1)));
+            if(idx<0 && landmarkImages[s.id]){
+                const img=node("img");img.src=landmarkImages[s.id];img.alt="";img.style.cssText="width:48px;height:36px;object-fit:contain";b.append(img);
+            }else b.append(node("b",idx<0?"⌖":String(idx+1)));
             if(px>.22||!pins.some(q=>q[0]!==x&&Math.abs(q[0]-x)<85&&Math.abs(q[1]-y)<32))b.append(node("span",title));
             b.setAttribute("aria-label",title);b.title=title;
             b.style.left=x+"px";b.style.top=y+"px";markers.append(b);
@@ -177,6 +183,10 @@
         page="point";selection=s;startPanel(s.name);const p=sites.find(t=>t.id===s.id), st=story(p);
         panel.append(node("small",data.period+" · 地点内容"));
         if(p){
+            if(landmarkImages[p.id]){
+                const img=node("img");img.src=landmarkImages[p.id];img.alt=p.name+"、街坊民居与行人的意象模型";
+                panel.append(img,node("small","意象模型 · iPhone 版可旋转查看"));
+            }
             panel.append(node("h3",st?.headline||(data.period==="历代"?p.question:"本时期暂无收录史料")),node("p",st?.account||(data.period==="历代"?p.fieldNote:"")));
             for(const work of p.works.filter(t=>data.period==="历代"||t.era===data.period))panel.append(node("p","“"+work.excerpt+"”"),node("small",work.era+" · "+work.author+"《"+work.title+"》"));
             panel.append(link("史料出处",st?.source||p.historySource));

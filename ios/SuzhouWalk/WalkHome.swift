@@ -108,6 +108,8 @@ struct WalkHome: View {
                         Button { panel = .point(stop) } label: {
                             if let n = journal.active.stops.firstIndex(where: { $0.id == stop.id }) {
                                 Text("\(n+1)").bold().frame(width: 34, height: 34)
+                            } else if let model = LandmarkModel(placeID: stop.id) {
+                                Image(model.thumbnail).resizable().scaledToFit().frame(width: 54, height: 48)
                             } else {
                                 Image(systemName: "mappin").frame(width: 34, height: 34)
                             }
